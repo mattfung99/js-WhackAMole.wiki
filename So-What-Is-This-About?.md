@@ -8,8 +8,8 @@ In my rendition of this game, the player simply tries to get rid of each mole (b
 
 ### Important!
 
-Please open the HTML files in Google Chrome only 
-(Haven't made this browser compatible yet 💯)
+Please open the HTML files in Google Chrome only 💯 
+(Haven't made this browser compatible yet)
 
 ### Perhaps Worth Knowing
 
