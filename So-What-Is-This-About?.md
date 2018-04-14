@@ -1,6 +1,6 @@
 ### A Quick Intro! 🥇 
 
-jsWhackAMole is a rendition of the original Whac-A-Mole arcade game created by Aaron Fechter in 1976. 
+js-WhackAMole is a rendition of the original Whac-A-Mole arcade game created by Aaron Fechter in 1976. 
 
 ### About the Game
 
